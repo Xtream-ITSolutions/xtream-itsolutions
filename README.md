@@ -333,6 +333,6 @@ Xtream-ITSolutions UG builds and operates modern, secure IT solutions — from m
 
 <br>
 
-<sub>© 2024–2026 Xtream-ITSolutions UG (haftungsbeschränkt) · Deutschland</sub>
+<sub>© 2024–2027 Xtream-ITSolutions UG (haftungsbeschränkt) · Deutschland</sub>
 
 </div>
